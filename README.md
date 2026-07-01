@@ -2,6 +2,10 @@
 
 Utilities for options implied volatility research. The repo currently includes a script to compute current IV, IV Rank, and IV Percentile for an equity ticker using Polygon.io’s Options API.
 
+## Documentation
+
+- [Vol Desk — System Overview](docs/vol-desk-system-overview.md): the mechanical GEX-based swing trading system, from scan to exit — data layer, grading filters, entry trigger, stop framework, profit-taking, and regime gates.
+
 ## iv_metrics.py
 
 Compute current ATM implied volatility and derive IV Rank and IV Percentile over a lookback window. Works with Polygon’s Starter plan endpoints.
