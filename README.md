@@ -5,6 +5,8 @@ Utilities for options implied volatility research. The repo currently includes a
 ## Documentation
 
 - [Vol Desk — System Overview](docs/vol-desk-system-overview.md): the mechanical GEX-based swing trading system, from scan to exit — data layer, grading filters, entry trigger, stop framework, profit-taking, and regime gates.
+- [Vol Desk — Entry & Exit Criteria](docs/vol-desk-entry-exit.md): the operational execution checklist — regime gate, five filters, the 5-minute trigger candle, the four stops, and T1 lock-and-ride.
+- [Vol Desk — Data Dictionary](docs/vol-desk-data-dictionary.md): column definitions for the scan outputs in `data/`, including the `cum_dir_delta` ≠ db_change caveat and call-batching notes.
 
 ## iv_metrics.py
 
